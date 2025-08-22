@@ -3,16 +3,7 @@
 
 ## 📌 Overview  
 This project implements the **classic Snake game** in Python using **Pygame**, with two modes:  
-- 🤖 **AI Mode** → Snake is controlled by a Deep Q-Learning Agent (DQN).  
-- 🎮 **Manual Mode** → You control the snake with arrow keys.  
-
-It also includes:  
-✅ Pause/Resume (`P`)  
-✅ Restart (`R`)  
-✅ High Score saving (`highscore.txt`)  
-✅ Menu system (choose AI or Manual mode at launch)  
-
----
+- 🤖 **AI Mode** → Snake is controlled by a Deep Q-Learning Agent (DQN).This project implements a classic Snake game using Python and Pygame, enhanced with AI capabilities. The AI is trained using a Deep Q-Network (DQN), a type of reinforcement learning algorithm, allowing it to learn and improve its performance over time. The AI controls the snake, making decisions based on the game's state to maximize its score.
 
 ## 🎯 Features  
 - **AI Mode**: Reinforcement learning with Deep Q-Network (DQN).  
@@ -21,8 +12,28 @@ It also includes:
 - **Restart**: Press `R` to restart instantly.  
 - **High Score**: Stored persistently in `highscore.txt`.  
 - **Menu System**: Pick AI or Manual mode before starting.  
-- **Real-Time Training Plot**: In AI mode, matplotlib shows score trends.  
+- **Real-Time Training Plot**: In AI mode, matplotlib shows score trends.
 
+🎮 **Manual Mode** → You control the snake with arrow keys.  
+It also includes:  
+✅ Pause/Resume (`P`)  
+✅ Restart (`R`)  
+✅ High Score saving (`highscore.txt`)  
+✅ Menu system (choose AI or Manual mode at launch)  
+
+---
+
+## Usage
+**Training the AI:** The AI will automatically start learning once you run the agent.py file. It will continuously play the game, learning from its actions and outcomes.
+**Playing the Game Manually:** You can modify the game.py file to allow for manual control if you wish to play the game yourself.
+
+## How It Works
+The AI in this project is based on a Deep Q-Network (DQN). Here's a brief overview of how it functions:
+
+**State Representation:** The game state is represented as an array of 11 values, capturing information about the snake's environment (e.g., obstacles, food location).
+**Action Space:** The AI can choose from three actions—move straight, turn left, or turn right.
+**Reward System:** The AI receives positive rewards for eating food and negative rewards for colliding with walls or itself.
+**Training:** The AI uses the Q-learning algorithm to train a neural network that predicts the best action to take given the current state
 ---
 
 ## 🛠 Installation  
